@@ -2,9 +2,7 @@
 
 A deep-sea themed top-down bullet-hell / roguelite survival shooter. Pilot a lone vessel through the abyss, fight waves of creatures and Pantheon god bosses, collect Abyss Shards, and unlock upgrades, characters, and cinematic endings.
 
-**▶ Play it here:** https://YOUR-USERNAME.github.io/abyssal-drift/
-
-_(replace `YOUR-USERNAME` with your GitHub username once Pages is live)_
+**▶ Play it here:** https://escottg0909.github.io/abyssal-drift/
 
 ## About
 
